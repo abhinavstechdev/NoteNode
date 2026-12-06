@@ -1,0 +1,6 @@
+{
+  "name": "NoteNode",
+  "description": "Privacy-focused minimalist Android notes application with Nothing OS-inspired monochrome design, checklists, voice notes, drawings, folders, tags, reminders, encrypted lock, backups, and home screen widgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

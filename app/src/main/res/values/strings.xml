@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">NoteNode</string>
+    <string name="subtitle_tagline">CAPTURE  •  ORGANIZE  •  REMEMBER</string>
+    <string name="widget_quick_capture_desc">Quickly create text notes, checklists, voice notes, or drawings.</string>
+    <string name="widget_pinned_notes_desc">View your pinned notes directly on the home screen.</string>
+    <string name="widget_checklist_desc">View and toggle checklist items without opening NoteNode.</string>
+    <string name="widget_recent_notes_desc">Quick access to your recently created or edited notes.</string>
+    <string name="widget_single_note_desc">Display a selected note on your home screen.</string>
+    <string name="widget_reminder_desc">Keep track of upcoming reminders and tasks.</string>
+    <string name="widget_shortcut_desc">Compact Nothing-style shortcuts for instant capture.</string>
+</resources>
